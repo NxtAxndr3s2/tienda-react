@@ -1,0 +1,81 @@
+@import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800&family=Rajdhani:wght@400;500;600;700&display=swap");
+
+:root {
+  --title-font: "Orbitron", sans-serif;
+  --body-font: "Rajdhani", sans-serif;
+  --ink: #f6f6f7;
+  --muted: #babac3;
+  --accent: #ff2f2f;
+  --accent-strong: #ff0000;
+  --accent-soft: rgba(255, 47, 47, 0.22);
+  --card-bg: #121218;
+  --border: #2b2b36;
+  --bg-layer-1: radial-gradient(circle at 8% 0%, rgba(255, 24, 24, 0.25), transparent 38%);
+  --bg-layer-2: radial-gradient(circle at 88% 15%, rgba(255, 48, 48, 0.14), transparent 35%);
+  --bg-layer-3: linear-gradient(160deg, #060607 0%, #0b0b0e 45%, #040405 100%);
+  background: #050507;
+  color: var(--ink);
+  font-family: var(--body-font);
+  line-height: 1.55;
+  font-weight: 500;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--bg-layer-1), var(--bg-layer-2), var(--bg-layer-3);
+  color: var(--ink);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+a {
+  text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+#root {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 0 1.6rem 2rem;
+}
+
+::selection {
+  background: var(--accent);
+  color: #fff;
+}
+
+:root[data-theme="light"] {
+  --ink: #1a1b21;
+  --muted: #535968;
+  --accent: #d91212;
+  --accent-strong: #b00000;
+  --accent-soft: rgba(217, 18, 18, 0.22);
+  --border: #d9dbe3;
+  --bg-layer-1: radial-gradient(circle at 8% 0%, rgba(217, 18, 18, 0.16), transparent 40%);
+  --bg-layer-2: radial-gradient(circle at 88% 15%, rgba(217, 18, 18, 0.1), transparent 35%);
+  --bg-layer-3: linear-gradient(160deg, #f8f9fc 0%, #f2f4f8 45%, #eceff5 100%);
+  background: #f3f5fa;
+}
